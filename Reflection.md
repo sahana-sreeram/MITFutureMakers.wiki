@@ -9,3 +9,12 @@ _Completed "Project 1" - Iris Dataset Tree model_
 In the head mentor lesson, we discussed the different stages of ML model creation and the three necessities of ML. Below is the process of creating an ML model:
 Raw Data --> Data Preprocessing (standardization, data augmentation) --> Machine Learning Algorithm (data splitting, train/validate/parameters) --> Model Evaluation (evaluate efficacy with test set)
 We also attended a seminar by Salila Yoon, which was about the importance of fostering an inclusive environment, and how to do so.
+
+### July 9, 2021
+We learned more about Deep Learning, and the differences between traditional ML and DL. One of the interesting bits of today's lesson was that Deep Learning is starting to become more prevalent due to three factors: Availability of data, improved algorithms, and improved technology (i.e. cloud computing infrastructure with AWS or IBM Cloud)
+
+ **Reflection activity: Think about a real-world problem and see if you can find a dataset that has the characteristics of the data of that problem.**
+1. Problem: vulnerabilities in systems that are prone to breaches/exploitation. Real world example: Solarwinds hack from a couple months ago
+2. Dataset: As an example, I just found a Kaggle Dataset that contains common vulnerabilities (https://www.kaggle.com/andrewkronser/cve-common-vulnerabilities-and-exposures)
+3. Solution: A deep learning model could be used to catch security vulnerabilities in system. This automatic detection model could potentially find/patch vulnerabilities before they are exploited
+4. DL algorithm: Convolutional Neural Networks (CNNs) - are used extensively for detecting anomalies
