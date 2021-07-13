@@ -18,3 +18,9 @@ We learned more about Deep Learning, and the differences between traditional ML 
 2. Dataset: As an example, I just found a Kaggle Dataset that contains common vulnerabilities (https://www.kaggle.com/andrewkronser/cve-common-vulnerabilities-and-exposures)
 3. Solution: A deep learning model could be used to catch security vulnerabilities in system. This automatic detection model could potentially find/patch vulnerabilities before they are exploited
 4. DL algorithm: Convolutional Neural Networks (CNNs) - are used extensively for detecting anomalies
+
+### July 12, 2021
+1. What are tensors and how are they used in Machine Learning?
+- Tensors are "containers" that can hold data. They are similar to matrices, but differ in the sense that matrices are strictly 2-dimensional, while tensors can be any dimension. They are used in ML as data structures used by neural networks.
+2. Observations about TensorFlow from the tutorial: TensorFlow is being updated by the community so often that following tutorials from even a couple of years ago can be challenging due to the amount of updates that occur in the time period. The platform itself is very intuitive and not impossible to use. 
+
