@@ -24,3 +24,10 @@ We learned more about Deep Learning, and the differences between traditional ML 
 - Tensors are "containers" that can hold data. They are similar to matrices, but differ in the sense that matrices are strictly 2-dimensional, while tensors can be any dimension. They are used in ML as data structures used by neural networks.
 2. Observations about TensorFlow from the tutorial: TensorFlow is being updated by the community so often that following tutorials from even a couple of years ago can be challenging due to the amount of updates that occur in the time period. The platform itself is very intuitive and not impossible to use. 
 
+### July 14, 2021
+We learned about Convolutional Neural Networks and how they are structured. The layers of a CNN are comprised of a convolution layer, an activation layer, a pooling layer, and a fully connected layer, which helps find the correct output. I also followed a tutorial to build a CNN to recognize digits using a Kaggle tutorial and dataset.
+
+### July 15, 2021
+Day 10: Learned about Algorithmic Bias and Datasets. We explored the 6 types of bias (sample, exclusion, measurement, observer, association, recall), as well as some examples. Most importantly, we discussed considerations for non-biased algorithms (data governance, model evaluation should have generalization across groups, include diversity in the taskforce, ethics education).
+We also attended a seminar by Crabwalk, where we learned about the 5-Step framework to setting and accomplishing goals!
+
