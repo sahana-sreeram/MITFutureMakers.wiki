@@ -31,3 +31,9 @@ We learned about Convolutional Neural Networks and how they are structured. The 
 Day 10: Learned about Algorithmic Bias and Datasets. We explored the 6 types of bias (sample, exclusion, measurement, observer, association, recall), as well as some examples. Most importantly, we discussed considerations for non-biased algorithms (data governance, model evaluation should have generalization across groups, include diversity in the taskforce, ethics education).
 We also attended a seminar by Crabwalk, where we learned about the 5-Step framework to setting and accomplishing goals!
 
+### July 16, 2021
+Day 11: By going further in depth with CNNs, I was able to gain more of a conceptual understanding of how they work. In the mentor session, we learned about the architecture of the CNN model (input, CONV, flatten, fully-connected layer), as well as how to adjust the kernel/filter. This allowed me to understand the MNIST dataset project better and work on completing Project 4 as well. 
+
+### July 19, 2021
+Day 14: We learned about another integral part of ML models and Neural Networks: loss functions. By definition, a loss function is the measure of error between the actual and model's predicted values. In application, loss functions allow for evaluation of the model. We went in depth into the regression (MSE, MSLE, MAE) and classification (Cross-entropy, Squared Hinge loss) loss functions, both of which are types of supervised Machine Learning. Learning about loss functions also allowed me to understand more of the code from past tutorials. 
+
