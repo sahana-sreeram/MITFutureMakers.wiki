@@ -37,3 +37,8 @@ Day 11: By going further in depth with CNNs, I was able to gain more of a concep
 ### July 19, 2021
 Day 14: We learned about another integral part of ML models and Neural Networks: loss functions. By definition, a loss function is the measure of error between the actual and model's predicted values. In application, loss functions allow for evaluation of the model. We went in depth into the regression (MSE, MSLE, MAE) and classification (Cross-entropy, Squared Hinge loss) loss functions, both of which are types of supervised Machine Learning. Learning about loss functions also allowed me to understand more of the code from past tutorials. 
 
+### July 20, 2021
+Day 15: We went further in depth with activation functions and when to use each function. 
+- Advantages of ReLU: prevents the "vanishing gradient" problem, is easy to implement and requires only the max() function, easy to implement because of its properties of linearity, therefore making it reliable and popular
+- Use-case of ReLU: ReLU is often used with CNNs (and with image data) because it is easy to implement with large amounts of data, takes less computational power, and is more reliable than sigmoid. 
+
