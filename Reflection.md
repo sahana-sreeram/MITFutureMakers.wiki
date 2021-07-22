@@ -42,3 +42,7 @@ Day 15: We went further in depth with activation functions and when to use each 
 - Advantages of ReLU: prevents the "vanishing gradient" problem, is easy to implement and requires only the max() function, easy to implement because of its properties of linearity, therefore making it reliable and popular
 - Use-case of ReLU: ReLU is often used with CNNs (and with image data) because it is easy to implement with large amounts of data, takes less computational power, and is more reliable than sigmoid. 
 
+### July 21, 2021
+Day 16: Had a discussion on ethics-driven ML, which included the tradeoff between accuracy and fairness, insight into why some companies don't disclose algorithmic details, and ML explainability. 
+- Worked on a classifier Neural Network which used facial images as input data and outputted the gender of the person in the image. The tutorial was very helpful because it went in-depth into examining the dataset and interpreting error.
+
