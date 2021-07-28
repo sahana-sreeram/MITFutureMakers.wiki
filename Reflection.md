@@ -46,3 +46,28 @@ Day 15: We went further in depth with activation functions and when to use each 
 Day 16: Had a discussion on ethics-driven ML, which included the tradeoff between accuracy and fairness, insight into why some companies don't disclose algorithmic details, and ML explainability. 
 - Worked on a classifier Neural Network which used facial images as input data and outputted the gender of the person in the image. The tutorial was very helpful because it went in-depth into examining the dataset and interpreting error.
 
+### July 23, 2021
+- Learned about how to prevent overfitting through regularizing, reducing model complexing, and employing dropout
+- Put these into practice by creating an overfitted model and using the above methods to minimize the overfitting and create an overall better model
+
+### July 26, 2021
+Day 21: Autoencoders
+- Autoencoders are a type of neural network that learn data representation through unsupervised methods. They are closely related to CNNs, since they utilize image data as well.
+- Features of Autoencoders: data-specific, lossy, automatic learning, contains an encoder, decoder, and latent space (hidden layer)
+- Applications of Autoencoders: Dimensionality reduction, denoising/adding noise to data, feature estimation, GANs
+
+### July 27, 2021
+Day 22: Affective Computing aka "Emotion AI"
+- Key Question: "What if we could build AI systems that could understand people's cognitive states?"
+- Affective AI can be used in areas like preventing emotion/feeling-induced accidents and predicting outcomes
+- AI cannot be emotive, but it can be emotionally intelligent
+
+### July 28, 2021
+Day 23: Natural Language Processing: The study of computational treatment of human language
+- Applications of NLP: sentiment analysis, chatbots, speech recognition, translation, automated summarization of text
+- Data preprocessing for NLP includes: converting text into encoded vector, noise removal, removal of stopwords, generation of clean ASCII text
+- Can use lemmatization
+- Feature extraction employs 'Bag of Words' and TF-IDF for vectorization
+- Types of models for NLP: Transformer, RNN, LSTM Network
+
+
